@@ -1,0 +1,11 @@
+<script>
+    let n = parseInt(prompt())
+    let sum = 0;
+    for (let i = 1; i <= 100; i++)
+    {
+        let rem = n % 10
+        sum = sum + rem
+        n = parseInt(n / 10)
+    }
+    document.write(sum + ":" + "Sum of digits")
+</script>

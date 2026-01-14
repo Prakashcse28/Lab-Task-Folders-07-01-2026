@@ -1,0 +1,21 @@
+<script>
+    let n = parseInt(prompt())
+    let temp = n;
+    let sum = 0;
+    for (let a = 1; a < 100; a++)
+    {
+        let rem = n % 10
+        n = parseInt(n / 10)
+        sum = rem * rem * rem + sum
+        document.write(sum)
+    }
+    
+    if (temp == sum)
+    {
+        document.write("Armstrong")
+    }
+    else
+    {
+        alert("No")
+    }
+</script>

@@ -1,0 +1,23 @@
+<script>
+    let n=parseInt(prompt());
+    let temp=n;
+    let rev = 0;
+    for (let i = 1; i <= n; i++)
+    {
+        let remain = n % 10
+        rev = rev * 10 + remain
+        n = parseInt(n / 10)
+        document.write(rev + "reverse")
+    }
+    
+    if (rev == temp)
+    {
+        alert("polindrome")
+
+    }
+    else
+    {
+        alert("NA")
+    }
+
+</script>
